@@ -1,6 +1,4 @@
-<?php
-session_start(); 
-?>
+
 <html>
 <head lang="en">
     <meta charset="UTF-8">
@@ -329,6 +327,6 @@ require_once('welcome.html');
 
 
 
-<!--<footer><center>Copyright 2017</center></footer>-->
+<!--<footer><center>Copyright July, 2018</center></footer>-->
 </body>
 </html>
